@@ -1,0 +1,30 @@
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.letter {
+  width: 54px;
+  height: 54px;
+  border: none;
+  border-radius: 8px;
+  background-color: #EBEBFC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #444;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.correct {
+  color: #03AB4F;
+}
+
+.empty {
+  color: #444;
+}
